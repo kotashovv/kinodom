@@ -1,0 +1,128 @@
+.services {
+    padding: 80px 0;
+    box-sizing: border-box;
+
+    &__control {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        box-sizing: border-box;
+        margin-top: 40px;
+
+        button {
+            background-color: transparent;
+            border: none;
+            padding: 5px;
+            box-sizing: border-box;
+            cursor: pointer;
+            
+            &.ser-btn-next {
+                transform: rotate(180deg);
+            }
+            img {
+                display: block;
+                width: 40px;
+                height: 40px;
+                transition: .35s ease;
+                filter: invert(.5);
+                
+            }
+            &:hover {
+                img{
+                    filter: invert(1);
+                }
+            }
+           
+        }
+    }
+
+    // .services__title
+    .services__nav {
+        display: flex;
+        width: fit-content;
+        box-sizing: border-box;
+
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+            background-color: #fff;
+            opacity: .4;
+            transition: .25s ease;
+
+            &.swiper-pagination-bullet-active {
+                background-color: var(--focus);
+                opacity: .7;
+            }
+        }
+    }
+
+    &__title {
+        margin-bottom: 40px;
+
+        h2 {
+            margin: 0;
+            display: block;
+            font-weight: 500;
+            font-size: 32px;
+        }
+    }
+
+    // .services__items
+
+    &__items {}
+
+    // .services__item-wrapper
+
+    &__item-wrapper {}
+
+    // .services__item-slide
+
+    &__item-slide {
+        .img {
+            height: 220px;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 12px;
+            margin-bottom: 20px;
+
+            img {
+                display: block;
+                height: 100%;
+                width: 100%;
+                box-sizing: border-box;
+                object-fit: cover;
+            }
+        }
+
+        .text {
+            h3 {
+                font-size: 18px;
+                font-weight: 500;
+                margin: 0;
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-size: 14px;
+                line-height: 1.4;
+                margin: 0;
+                color: var(--gray);
+                opacity: .8;
+            }
+        }
+    }
+}
+
+.container {}
+
+.swiper {}
+
+.swiper-wrapper {}
+
+.swiper-slide {}
+
+.img {}
+
+.text {}

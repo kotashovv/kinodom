@@ -1,10 +1,10 @@
 :root {
-    --black: #1C1B1B;
+    --black: rgb(18, 18, 18);
     --white: #fff;
-    --focus: #1543f8;
-    --focus-hover: #0e3df8;
+    --focus: rgb(234 42 51 );
+    --focus-hover: rgb(214, 29, 39);
     --inter: 'Inter', sans-serif;
-    --gray: #CACACA;
+    --gray: #e7e7e7;
 }
 
 $black: var(--black);
